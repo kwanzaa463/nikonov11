@@ -1,0 +1,13 @@
+name = input("Введите фамилия:")
+
+vowels = "аеёиоуыэюя"
+count = 0
+
+for letter in name.lower():
+    if letter in lowers:
+        count += 1
+
+result = (count % 15) % 17
+
+print("Количество гласных", count)
+print("Номер вашего варианта:", result)
